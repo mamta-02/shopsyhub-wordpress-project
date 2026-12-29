@@ -11,9 +11,7 @@ ShopZee is a fully responsive e-commerce website developed using WordPress. It p
 * Category-wise product browsing
 * Add to cart functionality
 * Product details and shopping pages
-* Clean and user-friendly UI using Elementor
-* Promotional popups for user engagement
-* Spin-to-win (Lucky Wheel) feature for discount offers
+* Clean and user-friendly UI using Elementor Pro
 
 ## 🛠️ Technologies Used
 
@@ -22,7 +20,7 @@ ShopZee is a fully responsive e-commerce website developed using WordPress. It p
 
 ### 🎨 Theme
 
-* Astra Theme (customized using Elementor)
+* Astra Theme (customized using Elementor Pro)
 
 ### 🔌 Plugins
 
