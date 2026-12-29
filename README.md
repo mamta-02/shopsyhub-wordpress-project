@@ -12,6 +12,7 @@ ShopZee is a fully responsive e-commerce website developed using WordPress. It p
 * Add to cart functionality
 * Product details and shopping pages
 * Clean and user-friendly UI using Elementor Pro
+* User account management (login, registration, and account dashboard)
 
 ## 🛠️ Technologies Used
 
