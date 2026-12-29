@@ -1,22 +1,24 @@
-# 🛍️ ShopsyHub - WordPress E-commerce Website
+# 🛍️ ShopZee - WordPress E-commerce Website
 
 ## 📌 Project Description
 
-ShopsyHub is a fully responsive e-commerce website built using WordPress. It allows users to browse products, view details, and simulate an online shopping experience.
+ShopZee is a fully responsive e-commerce website developed using WordPress. It provides users with a smooth online shopping experience, allowing them to browse products, explore categories, view product details, and simulate online purchases.
 
 ## 🚀 Features
 
 * Responsive design (mobile + desktop)
 * Product listing pages
-* Category-wise filtering
+* Category-wise product browsing
 * Add to cart functionality
-* Clean UI using Elementor
-* Popup offers for user engagement
-* Spin-to-win (Lucky Wheel) feature for discounts
+* Product details and shopping pages
+* Clean and user-friendly UI using Elementor
+* Promotional popups for user engagement
+* Spin-to-win (Lucky Wheel) feature for discount offers
 
 ## 🛠️ Technologies Used
 
 * WordPress
+* HTML & CSS (for design customization)
 
 ### 🎨 Theme
 
@@ -36,14 +38,14 @@ ShopsyHub is a fully responsive e-commerce website built using WordPress. It all
 ![Homepage](screenshots/Homepage.png)
 
 ### 🛍️ Product Page
-![Product Page](screenshots/Shopsyhub3.png)
+![Product Page](screenshots/ShopZee3.png)
 
 ### 🛒 Cart Page
-![Cart Page](screenshots/Shopsyhub2.png)
+![Cart Page](screenshots/ShopZee2.png)
 
 ## 🌐 Live Website
 
-https://shopsyhub.xyz/
+[https://shopzee.site/](https://shopzee.site/)
 
 ## 👩‍💻 Author
 
