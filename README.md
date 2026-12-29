@@ -29,19 +29,30 @@ ShopZee is a fully responsive e-commerce website developed using WordPress. It p
 * Elementor (for page building)
 * Elementor Pro (for advanced design features)
 * WooCommerce (for e-commerce functionality)
-* Popup Maker (for promotional popups and offers)
-* Lucky Wheel (for gamified discount offers)
+* NextDash (for User Authentication & User Account)
 
 ## 📸 Screenshots
 
 ### 🏠 Homepage
 ![Homepage](screenshots/Homepage.png)
 
-### 🛍️ Product Page
-![Product Page](screenshots/ShopZee3.png)
+### 🛍️ Shop Page
+![Shop Page](screenshots/Shop.png)
+
+### 📦 Product Page
+![Product Page](screenshots/Product%20Page.png)
 
 ### 🛒 Cart Page
-![Cart Page](screenshots/ShopZee2.png)
+![Cart Page](screenshots/Cart.png)
+
+### 💳 Checkout Page
+![Checkout Page](screenshots/Checkout.png)
+
+### 👤 Account Page
+![Account Page](screenshots/Account.png)
+
+### 📱 Mobile Navbar
+![Mobile Navbar](screenshots/navbar_mobile.jpeg)
 
 ## 🌐 Live Website
 
